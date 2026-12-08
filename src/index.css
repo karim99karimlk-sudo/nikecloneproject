@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Anton", "Oswald", "Helvetica Neue", Arial, sans-serif;
+  --font-condensed: "Oswald", "Helvetica Neue", Arial, sans-serif;
+  --font-sans: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+
+  --color-nike-black: #111111;
+  --color-nike-white: #ffffff;
+  --color-nike-surface: #f5f5f5;
+  --color-nike-surface-alt: #f6f6f6;
+  --color-nike-muted: #707072;
+  --color-nike-muted-alt: #757575;
+  --color-nike-border: #e5e5e5;
+  --color-nike-volt: #ceff00;
+  --color-nike-crimson: #d43f21;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: #111111;
+    background-color: #ffffff;
+    scroll-behavior: smooth;
+  }
+
+  button,
+  a,
+  select,
+  input {
+    outline-color: #111111;
+  }
+}
+
+.font-nike-display {
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
+  line-height: 0.96;
+  text-transform: uppercase;
+}
+
+.font-nike-condensed {
+  font-family: var(--font-condensed);
+  letter-spacing: -0.015em;
+  line-height: 1.02;
+}
+
+/* Hide scrollbars cleanly for horizontal carousels */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
